@@ -1,0 +1,16 @@
+{
+  "name": "Grameena Fashions — Men's Shirts & Jeans, Yellamanchili",
+  "short_name": "Grameena",
+  "description": "Trending men's casual shirts, check shirts and jeans in Yellamanchili. Genuine quality, honest prices. Order on WhatsApp or visit our store near RTC Complex.",
+  "start_url": "/grameena-fashions/",
+  "display": "standalone",
+  "background_color": "#0E140F",
+  "theme_color": "#0E140F",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "lang": "en-IN"
+}
